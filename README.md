@@ -38,6 +38,8 @@ A showcase of my development skills and creative projects. Check it out to see w
 ## ߓ Get in Touch
 - **GitHub:** [@King-Metallion](https://github.com/King-Metallion)
 - **Email:** mail@krrissje.link
+- **C-form:** [krrissje.wordpresss](https://krrissje.wordpress.com/contact/)
+- **YouTube:** [Krrissje's Music Mania](https://www.youtube.com/@KrrissjesMusicManiaTV/)
 - **Twitter/X:** [@your-handle]
 
 ---
